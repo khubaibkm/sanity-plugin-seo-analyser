@@ -7,7 +7,6 @@ export default defineConfig({
     {
       source: './src/index.ts',
       import: './dist/index.js',
-      require: './dist/index.cjs',
     },
   ],
 })
