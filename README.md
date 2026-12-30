@@ -1,6 +1,6 @@
 # sanity-plugin-seo-analyser
  
-A Yoast-style SEO analyser view for Sanity Studio v3, v4, and v5. Adds a dedicated **SEO Analysis** tab to any document type with three panels: SEO, Readability, and Social preview.
+A Yoast-style SEO analyser view for Sanity Studio v6 and v7. Adds a dedicated **SEO Analysis** tab to any document type with three panels: SEO, Readability, and Social preview.
 
 ## Features
 
@@ -9,7 +9,7 @@ A Yoast-style SEO analyser view for Sanity Studio v3, v4, and v5. Adds a dedicat
 - **Social tab** — Facebook/LinkedIn OG preview and X (Twitter) card preview with actual image rendering
 - Fully recursive text extraction — works with standard Portable Text blocks and any custom block types
 - Configurable field names, document types, word count threshold, and custom block text keys
-- Works with Sanity v3, v4, and v5
+- Works with Sanity v6 and v7
 
 ---
 

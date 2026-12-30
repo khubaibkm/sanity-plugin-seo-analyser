@@ -1,7 +1,7 @@
 {
   "name": "sanity-plugin-seo-analyser",
   "version": "0.1.2",
-  "description": "A Yoast-style SEO analyser view for Sanity Studio v3+ — SEO, Readability, and Social tabs with full Portable Text support.",
+  "description": "A Yoast-style SEO analyser view for Sanity Studio v6 and v7 — SEO, Readability, and Social tabs with full Portable Text support.",
   "keywords": [
     "sanity",
     "sanity-plugin",
@@ -10,20 +10,22 @@
     "portable-text",
     "readability"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khubaibkm/sanity-plugin-seo-analyser.git"
+  },
   "license": "MIT",
   "author": "Khubaib Ahmad",
   "type": "module",
   "exports": {
     ".": {
       "import": "./dist/index.js",
-      "require": "./dist/index.cjs",
       "default": "./dist/index.js"
     },
     "./package.json": "./package.json"
   },
   "sideEffects": false,
   "browserslist": "extends @sanity/browserslist-config",
-  "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "files": [
@@ -42,16 +44,19 @@
   },
   "devDependencies": {
     "@sanity/browserslist-config": "^1.0.5",
-    "@sanity/pkg-utils": "^7.0.0",
+    "@sanity/pkg-utils": "^14.3.8",
     "@types/react": "^19.0.0",
-    "sanity": "^3.0.0",
-    "typescript": "^5.7.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
+    "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "react": "^18.0.0 || ^19.0.0",
-    "sanity": "^3.0.0 || ^4.0.0 || ^5.0.0"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12"
   }
 }
